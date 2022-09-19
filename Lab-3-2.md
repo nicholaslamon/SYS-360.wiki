@@ -8,3 +8,6 @@
 
 `aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" --query "Reservations[*].Instances[*].[InstanceId,PublicIpAddress]"`
 
+**Filter Running Instances for Windows Instances**
+
+`aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" "Name=platform,Values=windows"`
