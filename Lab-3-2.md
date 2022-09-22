@@ -1,4 +1,4 @@
-## Useful Commands
+## Useful Commands for filtering and querying EC2 instances.
 
 **Filter & Query Running Instances for InstanceID**
 
