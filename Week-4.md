@@ -20,3 +20,5 @@ Elastic Block Storage (EBS) is a way to attach persistent storage to an EC2 inst
 * `sudo mkdir /mnt/data-store` <- Create a directory for mounting the new storage volume.
 * `sudo mount /dev/sdf /mnt/data-store`  <- Mount the new volume.
 * `echo "/dev/sdf   /mnt/data-store ext3 defaults,noatime 1 2" | sudo tee -a /etc/fstab` <- To configure the Linux instance to mount this volume whenever the instance is started, you will need to add a line to /etc/fstab.
+
+![image](https://user-images.githubusercontent.com/70776282/191848548-c38784d4-9b9c-4674-a7f7-989e16d09323.png)
