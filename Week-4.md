@@ -8,3 +8,15 @@
 If the object is encrypted with a client key, use the following options:
 
 `--sse-c --sse-c-key [key]`
+
+## EBS Volume Creation and Usage
+
+Elastic Block Storage (EBS) is a way to attach persistent storage to an EC2 instance. Doing so allows you to terminate instances and then relaunch them at a later date with the same configuration. In the lab this week, I created a volume, attached it to an instance, and then created and used a snapshot of that volume.
+
+### Some Useful Commands for EBS on the EC2 Instance
+
+* `df -h` <- Displays available storage on the instance.
+* `sudo mkfs -t ext3 /dev/sdf/` <- Create an ext3 file system on the new volume.
+* `sudo mkdir /mnt/data-store` <- Create a directory for mounting the new storage volume.
+* `sudo mount /dev/sdf /mnt/data-store`  <- Mount the new volume.
+* `echo "/dev/sdf   /mnt/data-store ext3 defaults,noatime 1 2" | sudo tee -a /etc/fstab` <- To configure the Linux instance to mount this volume whenever the instance is started, you will need to add a line to /etc/fstab.
