@@ -2,7 +2,7 @@
 * **VPC** - Virtual Private Cloud.
 * **Availability Zone (AZ)** - Redundant servers/services set up to mitigate failure.
 * **Economies of Scale** - As you use more from AWS, you pay less.
-* **LAMP** - Linux, Apache, MySQL, PHP.
+* **LAMP** - Linux (Operating System), Apache (Web Hosting Service), MySQL (Database Structure), PHP (Web Programming Language).
 * **EC2** - Elastic Cloud Compute
 * **IAM** - Identity and Access Management. Groups pertain to users while Roles pertain typically to applications.
 * **KMS** - Key Management Service.
