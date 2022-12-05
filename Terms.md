@@ -18,6 +18,7 @@
 * **AWS Athena** - ??? (RESEARCH THIS ASAP)
 * **DNS Firewall** - ???
 * **CloudFormation** - ???
+* **Security Groups** - Layer 3/4 firewall. "Host-based firewall."
 
 
 ## Things to review
