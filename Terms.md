@@ -22,4 +22,4 @@
 * Cloud deployment models
 * XaaS models
 * Programmatic access and IAM shit
-* System Status Checks <- AWS Checks that they have to repair??
+* System Status Checks <- AWS Checks that they have to repair (Never heard about this)
