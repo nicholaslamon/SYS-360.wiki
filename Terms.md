@@ -21,6 +21,7 @@
 * **Security Groups** - Layer 3/4 firewall. "Host-based firewall."
 * **NACL** - Stateless firewall assigned to VPC subnets.
 * **AWS Firewall** - Stateful firewall and IPS
+* **Lightsail** - ???
 
 
 ## Things to review
