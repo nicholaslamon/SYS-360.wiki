@@ -13,7 +13,7 @@
 * **Route53** - ???
 * **ELB** - ???
 * **CloudTrail** - stored in s3 buckets. Logging for AWS console access and activity.
-* **CloudWatch** - Alarms and shit.
+* **CloudWatch** - Alarms and shit. Log aggregation and monitoring. Syslog-type services.
 * **EventBridge** - ??? Used with CloudWatch?
 * **AWS Athena** - ??? (RESEARCH THIS ASAP)
 * **DNS Firewall** - ???
