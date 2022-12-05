@@ -9,3 +9,4 @@
 * **RDS** - Relational Database Service.
 * **EBS** - Elastic Block Storage. Block storage is kind of like a NFS where you just upload stuff to it rather than categorize it like in a database.
 * **SNS** - Simple notification Service.
+* **AWS Artifact** - Regulatory standards are stored here. Pulls down logs for auditing. Compliance standards.
