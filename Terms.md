@@ -29,3 +29,4 @@
 * XaaS models
 * Programmatic access and IAM shit
 * System Status Checks <- AWS Checks that they have to repair (Never heard about this)
+* Instance Status Checks <- Monitoring that detects problems you must repair. (Never heard about this)
