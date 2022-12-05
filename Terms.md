@@ -21,3 +21,4 @@
 
 * Cloud deployment models
 * XaaS models
+* Programmatic access and IAM shit
