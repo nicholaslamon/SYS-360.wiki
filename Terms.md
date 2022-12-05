@@ -15,3 +15,9 @@
 * **CloudTrail** - stored in s3 buckets. Logging.
 * **CloudWatch** - Alarms and shit.
 * **EventBridge** - ??? Used with CloudWatch?
+
+
+## Things to review
+
+* Cloud deployment models
+* XaaS models
