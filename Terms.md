@@ -19,7 +19,7 @@
 * **DNS Firewall** - ???
 * **CloudFormation** - ???
 * **Security Groups** - Layer 3/4 firewall. "Host-based firewall."
-* **NACL** - ???
+* **NACL** - Stateless firewall assigned to VPC subnets.
 * **AWS Firewall** - Stateful firewall and IPS
 
 
