@@ -12,11 +12,12 @@
 * **AWS Artifact** - Regulatory standards are stored here. Pulls down logs for auditing. Compliance standards.
 * **Route53** - ???
 * **ELB** - ???
-* **CloudTrail** - stored in s3 buckets. Logging.
+* **CloudTrail** - stored in s3 buckets. Logging for AWS console access and activity.
 * **CloudWatch** - Alarms and shit.
 * **EventBridge** - ??? Used with CloudWatch?
 * **AWS Athena** - ??? (RESEARCH THIS ASAP)
 * **DNS Firewall** - ???
+* **CloudFormation** - ???
 
 
 ## Things to review
