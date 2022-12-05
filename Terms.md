@@ -4,7 +4,7 @@
 * **Economies of Scale** - As you use more from AWS, you pay less.
 * **LAMP** - Linux (Operating System), Apache (Web Hosting Service), MySQL (Database Structure), PHP (Web Programming Language).
 * **EC2** - Elastic Cloud Compute
-* **IAM** - Identity and Access Management. Groups pertain to users while Roles pertain typically to applications.
+* **IAM** - Identity and Access Management. Groups pertain to users while Roles pertain typically to applications. A CSV that has all user data is in the Credential Report.
 * **KMS** - Key Management Service.
 * **RDS** - Relational Database Service.
 * **EBS** - Elastic Block Storage. Block storage is kind of like a NFS where you just upload stuff to it rather than categorize it like in a database.
