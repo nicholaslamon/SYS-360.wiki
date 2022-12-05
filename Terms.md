@@ -19,6 +19,8 @@
 * **DNS Firewall** - ???
 * **CloudFormation** - ???
 * **Security Groups** - Layer 3/4 firewall. "Host-based firewall."
+* **NACL** - ???
+* **AWS Firewall** - ???
 
 
 ## Things to review
