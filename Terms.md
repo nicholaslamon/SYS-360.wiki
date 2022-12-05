@@ -16,6 +16,7 @@
 * **CloudWatch** - Alarms and shit.
 * **EventBridge** - ??? Used with CloudWatch?
 * **AWS Athena** - ??? (RESEARCH THIS ASAP)
+* **DNS Firewall** - ???
 
 
 ## Things to review
