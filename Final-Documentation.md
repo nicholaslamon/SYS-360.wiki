@@ -40,3 +40,27 @@ See all of the rules created below:
 * Spin up three EC2 instances, all of which are AWS Linux with T2.Micros.
 * Go into the Network settings and change them from the default VPC to a new VPC.
 * Set two of the instances to the public subnet on the VPC, and one on the private subnet.
+* Attach each instance to the associated security group.
+
+
+Now, I'd name the machines to keep better track of which box is which:
+
+![image](https://user-images.githubusercontent.com/70776282/207927112-81da2ff7-9ac6-49d0-8847-8e3b3766eb73.png)
+
+`SSH` or use PutTY to get into the jumpbox, and then move the .pem key onto the jumpbox. Now, you should be able to access each box from the jumpbox but nowhere else. 
+
+From here, log on to the Apache machine and install the following packages:
+
+* `httpd`
+* `mysql-server`
+* `php php-mysql`
+
+Make sure to start all of these and enable them after they install.
+
+## SQL Installation
+
+For the MySQL installation, follow this guide:
+
+https://www.redhat.com/sysadmin/lamp-server
+
+The essence of it is running `sudo mysql_secure_installation` and going through the menu.
