@@ -65,9 +65,6 @@ https://www.redhat.com/sysadmin/lamp-server
 
 The essence of it is running `sudo mysql_secure_installation` and going through the menu.
 
+Checking to see that the connection is working:
 
-# Problems that Adam Needs to help with
-
-Cant get the `bind-address` option to work to set a remote database.
-![image](https://user-images.githubusercontent.com/70776282/207935201-7b3d9dbf-422e-4673-9296-b1636eb0ee23.png)
-located in /etc/my.cnf
+![image](https://user-images.githubusercontent.com/70776282/207955271-ab692405-deba-4958-b2cb-01d6c5a0d970.png)
