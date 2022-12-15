@@ -20,7 +20,7 @@ Once created, go to `NAT Gateways` on the left-hand menu, and click `Create NAT 
 
 ## EC2 Setup
 
-Security Group Setup:
+**Security Group Setup:**
 
 Create three new SG's, one for the private subnet, one for the apache server and one for the jumpbox.
 
@@ -29,7 +29,7 @@ See all of the rules created below:
 ![image](https://user-images.githubusercontent.com/70776282/207926398-13454618-521d-4706-9479-bef24e4a4389.png)
 
 
-Instance Setup:
+**Instance Setup:**
 
 * Spin up three EC2 instances, all of which are AWS Linux with T2.Micros.
 * Go into the Network settings and change them from the default VPC to a new VPC.
