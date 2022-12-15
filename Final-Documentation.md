@@ -17,6 +17,12 @@ Once created, go to `NAT Gateways` on the left-hand menu, and click `Create NAT 
 
 ![image](https://user-images.githubusercontent.com/70776282/207926014-7f46c674-9f2d-4c44-b621-27916c76a968.png)
 
+After the NG is made, go to `Route Tables` and select the private subnet's routing table.
+
+Once there, select `Edit Routes` and add a new route that emulates the following, only instead of my NG ID, use your own:
+
+![image](https://user-images.githubusercontent.com/70776282/207926905-baf50bcb-7971-48cd-b32d-d70ad05e7cab.png)
+
 
 ## EC2 Setup
 
