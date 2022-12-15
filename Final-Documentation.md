@@ -1,0 +1,36 @@
+## VPC Setup
+Spin up a new VPC with the following settings:
+* Select `VPc and more`.
+* Create a name, and pick a private IP range with a CIDR.
+* Select 1 Availability Zone.
+* Select 1 public and 1 private subnet.
+* Click Create.
+
+![image](https://user-images.githubusercontent.com/70776282/207925628-72602cf3-9985-490d-aedd-1c7fb130ce7d.png)
+
+Once created, go to `NAT Gateways` on the left-hand menu, and click `Create NAT Gateway`.
+
+* Name your NAT Gateway
+* Attach it to your public subnet.
+* Allocate an Elastic IP
+* (Optional) Give it a Name tag with the name of the NG.
+
+![image](https://user-images.githubusercontent.com/70776282/207926014-7f46c674-9f2d-4c44-b621-27916c76a968.png)
+
+
+## EC2 Setup
+
+Security Group Setup:
+
+Create three new SG's, one for the private subnet, one for the apache server and one for the jumpbox.
+
+See all of the rules created below:
+
+![image](https://user-images.githubusercontent.com/70776282/207926398-13454618-521d-4706-9479-bef24e4a4389.png)
+
+
+Instance Setup:
+
+* Spin up three EC2 instances, all of which are AWS Linux with T2.Micros.
+* Go into the Network settings and change them from the default VPC to a new VPC.
+* Set two of the instances to the public subnet on the VPC, and one on the private subnet.
