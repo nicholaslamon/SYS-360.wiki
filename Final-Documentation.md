@@ -32,7 +32,7 @@ Create three new SG's, one for the private subnet, one for the apache server and
 
 See all of the rules created below:
 
-![image](https://user-images.githubusercontent.com/70776282/207926398-13454618-521d-4706-9479-bef24e4a4389.png)
+![image](https://user-images.githubusercontent.com/70776282/207955603-46b53b08-29c5-4ffc-bd9d-2b21ed2fbb9a.png)
 
 
 **Instance Setup:**
