@@ -89,3 +89,15 @@ From there, go back to CloudWatch and create some alarms and a dashboard.
 ![image](https://user-images.githubusercontent.com/70776282/208173917-967135d1-afec-4ef1-b8c1-76fc13d920a1.png)
 
 ![image](https://user-images.githubusercontent.com/70776282/208173950-3f0b3aec-8c88-4181-9b9f-a6c8c11c460b.png)
+
+
+## CloudTrail
+
+Monitoring and auditing for our AWS instance.
+
+Create a new trail that monitors management and insight events. This will monitor things that get uploaded and moved around in the S3 bucket, as well as create .JSON files for event parsing. Here's an example of one that is from me uploading two files while also using KMS encryption:
+
+![image](https://user-images.githubusercontent.com/70776282/208176044-d8c0cde8-8b3e-4cec-a54e-ee4724df0e61.png)
+
+
+![image](https://user-images.githubusercontent.com/70776282/208176013-4c495547-1222-4400-accd-5f51f1683d52.png)
