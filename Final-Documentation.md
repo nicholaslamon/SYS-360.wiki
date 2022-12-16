@@ -68,3 +68,14 @@ The essence of it is running `sudo mysql_secure_installation` and going through 
 Checking to see that the connection is working:
 
 ![image](https://user-images.githubusercontent.com/70776282/207955271-ab692405-deba-4958-b2cb-01d6c5a0d970.png)
+
+## CloudWatch
+
+Super easy to configure.
+
+* Go to each instance and go to the `Actions` menu.
+* Navigate to `Monitor and troubleshoot`
+* Select `Manage detailed monitoring`
+
+
+From there, go back to CloudWatch and create some alarms.
