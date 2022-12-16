@@ -78,4 +78,14 @@ Super easy to configure.
 * Select `Manage detailed monitoring`
 
 
-From there, go back to CloudWatch and create some alarms.
+From there, go back to CloudWatch and create some alarms and a dashboard.
+
+### CloudWatch Dashboard and Alarms
+
+![image](https://user-images.githubusercontent.com/70776282/208173823-d4147ce7-0de8-4f09-b68b-d5710a73c7db.png)
+
+![image](https://user-images.githubusercontent.com/70776282/208173880-219538e0-ac50-40b3-a4e0-ad72cd72a980.png)
+
+![image](https://user-images.githubusercontent.com/70776282/208173917-967135d1-afec-4ef1-b8c1-76fc13d920a1.png)
+
+![image](https://user-images.githubusercontent.com/70776282/208173950-3f0b3aec-8c88-4181-9b9f-a6c8c11c460b.png)
